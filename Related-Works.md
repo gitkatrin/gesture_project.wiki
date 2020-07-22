@@ -56,7 +56,7 @@ _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential i
 ## 3.2 Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
 _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
 
-## 3.4 Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
+## 3.3 Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
 - **state based** to gesture learning and recognition
 - **2D images**
 - **real-time on-line performance** through the computational efficient of the recognizer
@@ -85,7 +85,7 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
 
-## 3.5 Connectionist Approach to Hand Gesture Recognition ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
+## 3.4 Connectionist Approach to Hand Gesture Recognition ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
 * Time Delay Neural Network 
 
 _Yang MH., Ahuja N. (2001) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
