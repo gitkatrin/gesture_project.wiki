@@ -1,4 +1,4 @@
-# 1. areas of application of gesture recognition (not only hand gestures)
+# 1. Areas of application of gesture recognition (not only hand gestures)
 * developing aids for the hearing impaired
 * enabling very young children to interact with computers
 * designing techniques for forensic identification
@@ -12,7 +12,7 @@
 
 _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews), vol. 37, no. 3, pp. 311-324, May 2007, doi: 10.1109/TSMCC.2007.893280._
 
-# 2. related works from company's
+# 2. Related works from company's
 ## 2.1 Project Soli from Google ([Project Soli Youtube video](https://www.youtube.com/watch?v=0QNiZfSsPc0&list=PLyDUTAQn7hKbzpB6d2aScJm8vCrPVAtMb&index=2&t=1s))
 * interaction sensor; recognizes **dynamic** hand/fingers gestures
 * using **radar technology**
