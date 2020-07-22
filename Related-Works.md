@@ -34,6 +34,22 @@ _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions 
 
 # Tools for hand gesture recognition
 ## Hidden Markov Model (HMM) ([IEE article](https://ieeexplore.ieee.org/document/223161))
+- **Human action** recognition method
+- characterized by its learning capability and time-scale invariability
+- recognition rates of sports scenes are higher than 90%
+- recognition rate was improved by mixing the data from two subjects for learning
+- deals with **2D images** but can be extended to 3D object using aspect graphs in assigning symbols
+- **applicability to multi-modal time-sequential pattern recognition** (sensor fusion problems)
+- Process:
+> 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
+> 2. the sequence is converted into a **symbol sequence** by vector quantization
+> 3. the parameters (one per category) will be **assign in learning human action categories**
+> 4. After recognizing an observed sequence, the **best matches for this sequence will be choosen**
+- Usage:
+> - finding shoplifters in department stores
+> - dangerous behavior in kindergarten
+> - recognize words by analyzing sound and height of lip data
+
 _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential images using hidden Markov model," Proceedings 1992 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, Champaign, IL, USA, 1992, pp. 379-385, doi: 10.1109/CVPR.1992.223161._
 ## Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
 _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
