@@ -10,8 +10,8 @@
 - distance learning/tele-teaching assistance
 - monitoring automobile drivers' alertness/drowsiness levels
 
-[[hhttps://images.squarespace-cdn.com/content/5438bd1be4b0446f6692b906/1433988961257-YSVSS8FAKD17IO3J4PU7/image-asset.png?content-type=image%2Fpng
-|alt=octocat]]
+[[https://images.squarespace-cdn.com/content/5438bd1be4b0446f6692b906/1433988961257-YSVSS8FAKD17IO3J4PU7/image-asset.png?content-type=image%2Fpng
+|ALT TEXT]]
 
 _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews), vol. 37, no. 3, pp. 311-324, May 2007, doi: 10.1109/TSMCC.2007.893280._
 
