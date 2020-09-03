@@ -9,7 +9,8 @@
 - communicating in video conferencing
 - distance learning/tele-teaching assistance
 - monitoring automobile drivers' alertness/drowsiness levels
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[hhttps://images.squarespace-cdn.com/content/5438bd1be4b0446f6692b906/1433988961257-YSVSS8FAKD17IO3J4PU7/image-asset.png?content-type=image%2Fpng
+|alt=octocat]]
 _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions on Systems, Man, and Cybernetics, Part C (Applications and Reviews), vol. 37, no. 3, pp. 311-324, May 2007, doi: 10.1109/TSMCC.2007.893280._
 
 # 2. Related works from company's
