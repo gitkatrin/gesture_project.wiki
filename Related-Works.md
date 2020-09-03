@@ -14,7 +14,7 @@ _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions 
 
 # 2. Related works from company's
 ## 2.1 Project Soli from Google ([Project Soli Youtube video](https://www.youtube.com/watch?v=0QNiZfSsPc0&list=PLyDUTAQn7hKbzpB6d2aScJm8vCrPVAtMb&index=2&t=1s))
-[![N|Soli](https://images.squarespace-cdn.com/content/5438bd1be4b0446f6692b906/1433988961257-YSVSS8FAKD17IO3J4PU7/image-asset.png?content-type=image%1Fpng)]
+[![N|Soli](https://images.squarespace-cdn.com/content/5438bd1be4b0446f6692b906/1433988961257-YSVSS8FAKD17IO3J4PU7/image-asset.png?content-type=image%2Fpng| width=100)]
 - interaction sensor; recognizes **dynamic** hand/fingers gestures
 - using **radar technology**
 - track sub-millimeter motions at high speed and accuracy
