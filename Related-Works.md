@@ -30,11 +30,17 @@ _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions 
 - using a **camera**
 
 ## 2.3 7-er, 5-er and 3-er BMW gesture control ([3-er BMW gesture control Youtube video](https://www.youtube.com/watch?v=cq-NGCpyEM8&list=PLyDUTAQn7hKbzpB6d2aScJm8vCrPVAtMb&index=4))
+
+![BMW](https://cdn.bimmertoday.de/wp-content/uploads/BMW-iDrive-2015-CES-Touchscreen-Display-Gestensteuerung-06.jpg)
+
 - sensor is on the interior rearview mirror
 - recognizes **dynamic** finger position
 - you can add gestures
 
 ## 2.4 Xbox 360 Kinect ([Xbox 360 Kincet Youtube video](https://www.youtube.com/watch?v=oyjNqksc-m8&list=PLyDUTAQn7hKbzpB6d2aScJm8vCrPVAtMb&index=17))
+
+![BMW](https://images-na.ssl-images-amazon.com/images/I/31pypkkCMZL.jpg)
+
 - full-body tracking
 - recognize the body and mirror the movements in the game
 
