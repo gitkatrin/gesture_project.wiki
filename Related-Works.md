@@ -23,6 +23,9 @@ _S. Mitra and T. Acharya, "Gesture Recognition: A Survey," in IEEE Transactions 
 - fits onto a chip, can be used in different devices like smartphone, tablet, smartwatch, headphones, ...
 
 ## 2.2 DJI Spark Drone Alpine ([DJI Spark Drone Alpine Youtube video](https://www.youtube.com/watch?v=jGPsSESuH90&list=PLyDUTAQn7hKbzpB6d2aScJm8vCrPVAtMb&index=4&t=8s))
+
+![Drohne](https://www.drohnen.de/wp-content/uploads/2017/05/IMG_2967.jpg)
+
 - face detection and **static** hand gesture control
 - using a **camera**
 
