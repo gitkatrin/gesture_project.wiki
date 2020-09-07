@@ -47,8 +47,8 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
     - spatial data is updated
 3. stage sequence:
     - represents the gesture
-## 3.2 Usage:
-    - (in this case) an experimental system that plays a game of "Simon Says" with the user
+## 3.2 Usage
+- (in this case) an experimental system that plays a game of "Simon Says" with the user
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
 
