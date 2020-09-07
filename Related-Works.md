@@ -97,7 +97,18 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
 
-## 3.4 Connectionist Approach to Hand Gesture Recognition ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
+## 3.4 Connectionist Approach to Hand Gesture Recognition 
 - Time Delay Neural Network 
+
+## 3.5 Motion Trajectories ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
+- for **extracting and classifying two-dimensional** motions
+- using a **time-delay neuronal network**
+- Process/Algorithm:
+  1. performing a **micrscale** to generate homogeneous regions in each frame
+  2. regions between consecutive frames are then matched to obtain two-view correspondences
+  3. defining pixel matches by computing affine transformations from each pair of corresponding regions
+  4. concatenating (verketten) pixel matches over consecutive image pairs to obtain pixel-level motion trajectories across image sequence
+  5. Motion pattern are learned from extracted trajectories using a time-delay neuronal network
+
 
 _Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
