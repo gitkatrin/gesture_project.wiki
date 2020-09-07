@@ -11,7 +11,7 @@
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
 4. After recognizing an observed sequence, the **best matches for this sequence will be choosen** (calculates the combined probability of the membership, compares the probability with a threshold, and decides whether the data is accepted or rejected)
-- Usage:
+## Usage:
   - finding shoplifters in department stores
   - dangerous behavior in kindergarten
   - recognize words by analyzing sound and height of lip data
