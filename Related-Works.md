@@ -100,4 +100,4 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
 ## 3.4 Connectionist Approach to Hand Gesture Recognition ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
 - Time Delay Neural Network 
 
-_Yang MH., Ahuja N. (2001) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
+_Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
