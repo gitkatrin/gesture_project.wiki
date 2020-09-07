@@ -7,14 +7,13 @@
 - **applicability to multi-modal time-sequential pattern recognition** (sensor fusion problems)
 - **number of states and structure of HMM must be predefined** (different to FSM below); well-aligned data segments are required
 
-## 1.1 Process:
-![HMM Process](file:///C:/Users/katrin.gloewing/Desktop/Bild5.png)
+## 1.1 Process
 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
 4. After recognizing an observed sequence, the **best matches for this sequence will be choosen** (calculates the combined probability of the membership, compares the probability with a threshold, and decides whether the data is accepted or rejected)
 
-## 1.2 Usage:
+## 1.2 Usage
 - finding shoplifters in department stores
 - dangerous behavior in kindergarten
 - recognize words by analyzing sound and height of lip data
@@ -31,7 +30,7 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 - **segments ans aligns the training data and produces the gesture model at once** (different to HMM above)
 - reduces the computation complexity (in comparison to HMM) by **associating each state with a threshold that learned from data, recognition is done based on the data at current point in time and the context indormation that is stored in the FSM**
 - publisher are currently working on a unsupervised model construction method to make training simpler and better
-- Prozess:
+## 3.1 Prozess:
 1. gesture defining: an ordered sequence of states in spatial-temporal space by using spatial clustering and temporal alignment
 2. position of the centers of the head and both hands of the user are used as features (located by a color based tracking method)
 3. Training data of a given gesture to learn the spatial information
@@ -48,7 +47,7 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
     - spatial data is updated
 3. stage sequence:
     - represents the gesture
-- Usage:
+## 3.2 Usage:
     - (in this case) an experimental system that plays a game of "Simon Says" with the user
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
@@ -59,12 +58,13 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
 # 5. Motion Trajectories ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
 - for **extracting and classifying two-dimensional** motions
 - using a **time-delay neuronal network**
-- Process/Algorithm:
+## 5.1 Process/Algorithm:
   1. performing a **micrscale** to generate homogeneous regions in each frame
   2. regions between consecutive frames are then matched to obtain two-view correspondences
   3. defining pixel matches by computing affine transformations from each pair of corresponding regions
   4. concatenating (verketten) pixel matches over consecutive image pairs to obtain pixel-level motion trajectories across image sequence
   5. Motion pattern are learned from extracted trajectories using a time-delay neuronal network
+## 5.2 Usage:
 
 
 _Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
