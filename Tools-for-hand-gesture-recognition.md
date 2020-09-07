@@ -6,7 +6,7 @@
 - deals with **2D images** but can be extended to 3D object using aspect graphs in assigning symbols
 - **applicability to multi-modal time-sequential pattern recognition** (sensor fusion problems)
 - **number of states and structure of HMM must be predefined** (different to FSM below); well-aligned data segments are required
-- Process:
+## Process:
 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
