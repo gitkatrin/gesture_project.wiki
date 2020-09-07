@@ -6,15 +6,17 @@
 - deals with **2D images** but can be extended to 3D object using aspect graphs in assigning symbols
 - **applicability to multi-modal time-sequential pattern recognition** (sensor fusion problems)
 - **number of states and structure of HMM must be predefined** (different to FSM below); well-aligned data segments are required
-## Process:
+
+## 1.1 Process:
 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
 4. After recognizing an observed sequence, the **best matches for this sequence will be choosen** (calculates the combined probability of the membership, compares the probability with a threshold, and decides whether the data is accepted or rejected)
-## Usage:
-  - finding shoplifters in department stores
-  - dangerous behavior in kindergarten
-  - recognize words by analyzing sound and height of lip data
+
+## 1.2 Usage:
+- finding shoplifters in department stores
+- dangerous behavior in kindergarten
+- recognize words by analyzing sound and height of lip data
 
 _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential images using hidden Markov model," Proceedings 1992 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, Champaign, IL, USA, **1992**, pp. 379-385, doi: 10.1109/CVPR.1992.223161._
 
