@@ -1,5 +1,4 @@
-# 3. Tools for hand gesture recognition
-## 3.1 Hidden Markov Model (HMM) ([IEE article](https://ieeexplore.ieee.org/document/223161))
+# Hidden Markov Model (HMM) ([IEE article](https://ieeexplore.ieee.org/document/223161))
 - **Human action** recognition method
 - characterized by its learning capability and time-scale invariability
 - recognition rates of sports scenes are higher than 90%
@@ -19,10 +18,10 @@
 
 _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential images using hidden Markov model," Proceedings 1992 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, Champaign, IL, USA, **1992**, pp. 379-385, doi: 10.1109/CVPR.1992.223161._
 
-## 3.2 Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
+# Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
 _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
 
-## 3.3 Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
+# Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
 - **state based** to gesture learning and recognition
 - **2D images**
 - **real-time on-line performance** through the computational efficient of the recognizer
@@ -51,10 +50,10 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
 
-## 3.4 Connectionist Approach to Hand Gesture Recognition 
+# Connectionist Approach to Hand Gesture Recognition 
 - Time Delay Neural Network 
 
-## 3.5 Motion Trajectories ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
+# Motion Trajectories ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
 - for **extracting and classifying two-dimensional** motions
 - using a **time-delay neuronal network**
 - Process/Algorithm:
