@@ -59,7 +59,7 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
 - for **extracting and classifying two-dimensional** motions
 - using a **time-delay neuronal network**
 ## 5.1 Process/Algorithm:
-  1. performing a **multiscale segmention** to generate homogeneous regions in each frame
+  1. performing a **multiscale segmentation** to generate homogeneous regions in each frame
   2. regions between consecutive frames are then matched to obtain two-view correspondences
   3. defining pixel matches by computing affine transformations from each pair of corresponding regions
   4. concatenating (verketten) pixel matches over consecutive image pairs to obtain pixel-level motion trajectories across image sequence
