@@ -8,7 +8,7 @@
 - **number of states and structure of HMM must be predefined** (different to FSM below); well-aligned data segments are required
 
 ## 1.1 Process:
-([HMM Process](file:///C:/Users/katrin.gloewing/Desktop/Bild5.png))
+![HMM Process](file:///C:/Users/katrin.gloewing/Desktop/Bild5.png)
 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
