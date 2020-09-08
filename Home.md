@@ -15,4 +15,5 @@ Welcome to the gesture_project wiki!
     - [3. Finite State Machines (FSMs)](https://github.com/gitkatrin/gesture_project/wiki/Tools#3-finite-state-machines-fsms-iee-article)
     - [4. Connectionist Approach to Hand Gesture Recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools#4-connectionist-approach-to-hand-gesture-recognition)
     - [5. Motion Trajectories](https://github.com/gitkatrin/gesture_project/wiki/Tools#5-motion-trajectories-springerlink-article)
+- ## [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
 
