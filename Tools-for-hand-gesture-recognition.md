@@ -22,7 +22,14 @@ _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential i
 
 # 2. Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
 _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
+- runs in **near real-time** (notwithstanding the use of stochastic methods)
+- result: highly rubust **tracking of agile motion**
 
+## Process/Algorithm
+1. use **"factored sampling"** in which the probability distribution of possible interpretations is presented by a **randomly generated set**
+2. use **dynamical models with visual observations** (stochastic methods)
+
+## Usage
 # 3. Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
 - **state based** to gesture learning and recognition
 - **2D images**
