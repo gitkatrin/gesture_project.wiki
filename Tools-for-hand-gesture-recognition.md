@@ -21,7 +21,7 @@
 _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential images using hidden Markov model," Proceedings 1992 IEEE Computer Society Conference on Computer Vision and Pattern Recognition, Champaign, IL, USA, **1992**, pp. 379-385, doi: 10.1109/CVPR.1992.223161._
 
 # 2. Condensation Algorithm ([SpringerLink article](https://rd.springer.com/article/10.1023%2FA%3A1008078328650))
-_Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
+
 - runs in **near real-time** (notwithstanding the use of stochastic methods)
 - result: highly rubust **tracking of agile motion**
 
@@ -30,6 +30,8 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 2. use **dynamical models with visual observations** (stochastic methods)
 
 ## Usage
+_Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
+
 # 3. Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
 - **state based** to gesture learning and recognition
 - **2D images**
