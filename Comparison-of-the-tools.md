@@ -1,4 +1,4 @@
-| Tool                 | Input: Dimension | Input: Static/Active | Time              |  Recognition rate | Execution time | Published in |
+| Tool                 | Input: Dimension | Input: Static/Active | Time              |  Recognition rate | Execution time | Published    |
 |----------------------|------------------|----------------------|-------------------|-------------------|----------------|--------------|
 |Hidden Markov Model   |2D/3D             |active                |discrete/continious|> 90%              |a few seconds (even for time series over a thousand terms)|1992|
 |Condensation Algorithm|2D                |static/active         |near real-time     |                   |                |1998|
