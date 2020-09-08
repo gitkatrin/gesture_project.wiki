@@ -30,6 +30,10 @@ _J. Yamato, J. Ohya and K. Ishii, "Recognizing human action in time-sequential i
 2. use **dynamical models with visual observations** (stochastic methods)
 
 ## Usage
+- vision-based robot localization of mobile robots
+- recognizing human gestures in image sequences
+- face recognition in video sequences
+
 _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual Tracking. International Journal of Computer Vision 29, 5–28 (1998). https://doi.org/10.1023/A:1008078328650_
 
 # 3. Finite State Machines (FSMs) ([IEE article](https://ieeexplore.ieee.org/document/840667))
@@ -51,7 +55,9 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 3. stage sequence:
     - represents the gesture
 ## 3.2 Usage
-- (in this case) an experimental system that plays a game of "Simon Says" with the user
+- recognizing hands (an experimental system that plays a game of "Simon Says" with the user)
+- recognizing face (an experimental system that plays a game of "Simon Says" with the user)
+- recognizing language bei grammar
 
 _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using finite state machines," Proceedings Fourth IEEE International Conference on Automatic Face and Gesture Recognition (Cat. No. PR00580), Grenoble, France, **2000**, pp. 410-415, doi: 10.1109/AFGR.2000.840667._
 
@@ -65,6 +71,6 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
   4. **concatenating (verketten) pixel matches** over consecutive image pairs to obtain pixel-level motion trajectories across image sequence
   5. Motion pattern are learned from extracted trajectories using a **time-delay neuronal network**
 ## 4.2 Usage
-
+- recognizing hand gestures
 
 _Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
