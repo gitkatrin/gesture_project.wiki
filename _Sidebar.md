@@ -6,7 +6,7 @@
     - [2.2 DJI Spark Drone Alpine](https://github.com/gitkatrin/gesture_project/wiki/Related-Works#22-dji-spark-drone-alpine-dji-spark-drone-alpine-youtube-video)
     - [2.3 7-er, 5-er and 3-er BMW gesture control](https://github.com/gitkatrin/gesture_project/wiki/Related-Works#23-7-er-5-er-and-3-er-bmw-gesture-control-3-er-bmw-gesture-control-youtube-video)
     - [2.4 Xbox 360 Kinect](https://github.com/gitkatrin/gesture_project/wiki/Related-Works#24-xbox-360-kinect-xbox-360-kincet-youtube-video)
-- ## [Tools for hand gesture recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools)
+- ## [Tools for hand gesture recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition)
     - [1. Hidden Markov Model (HMM)](https://github.com/gitkatrin/gesture_project/wiki/Tools#1-hidden-markov-model-hmm-iee-article)
     - [2. Condensation Algorithm](https://github.com/gitkatrin/gesture_project/wiki/Tools#2-condensation-algorithm-springerlink-article)
     - [3. Finite State Machines (FSMs)](https://github.com/gitkatrin/gesture_project/wiki/Tools#3-finite-state-machines-fsms-iee-article)
