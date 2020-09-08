@@ -7,7 +7,7 @@
 - **applicability to multi-modal time-sequential pattern recognition** (sensor fusion problems)
 - **number of states and structure of HMM must be predefined** (different to FSM below); well-aligned data segments are required
 
-## 1.1 Process
+## 1.1 Process/Algorithm
 1. one set of **time-sequential images** is transformed into an **image feature vector sequence** 
 2. the sequence is converted into a **symbol sequence** by vector quantization
 3. the parameters (one per category) will be **assign in learning human action categories**
@@ -30,13 +30,7 @@ _Isard, M., Blake, A. CONDENSATION—Conditional Density Propagation for Visual 
 - **segments ans aligns the training data and produces the gesture model at once** (different to HMM above)
 - reduces the computation complexity (in comparison to HMM) by **associating each state with a threshold that learned from data, recognition is done based on the data at current point in time and the context indormation that is stored in the FSM**
 - publisher are currently working on a unsupervised model construction method to make training simpler and better
-## 3.1 Prozess:
-1. gesture defining: an ordered sequence of states in spatial-temporal space by using spatial clustering and temporal alignment
-2. position of the centers of the head and both hands of the user are used as features (located by a color based tracking method)
-3. Training data of a given gesture to learn the spatial information
-4. group this data into segments that are automatically aligned temporally (temporal information further to build a Finite State Machine recognizer)
-5. each gesture has a FSM to the temporal information
-- Program/Algorithm:
+## 3.1 Prozess/Algorithm
   - each state sequence is a FSM recognizer for a gesture
 1. stage sequence:
     - spatial and temporal information of data are decoupled
@@ -59,13 +53,13 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
 # 5. Motion Trajectories ([SpringerLink article](https://rd.springer.com/chapter/10.1007/978-1-4615-1423-7_3))
 - for **extracting and classifying two-dimensional** motions
 - using a **time-delay neuronal network**
-## 5.1 Process/Algorithm:
+## 5.1 Process/Algorithm
   1. performing a **multiscale segmentation** to generate homogeneous regions in each frame
   2. regions between consecutive frames are **matched to obtain two-view correspondences**
   3. defining pixel matches by **computing affine transformations** from each pair of corresponding regions
   4. **concatenating (verketten) pixel matches** over consecutive image pairs to obtain pixel-level motion trajectories across image sequence
   5. Motion pattern are learned from extracted trajectories using a **time-delay neuronal network**
-## 5.2 Usage:
+## 5.2 Usage
 
 
 _Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
