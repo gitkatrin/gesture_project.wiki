@@ -13,7 +13,6 @@ Welcome to the gesture_project wiki!
     - [1. Hidden Markov Model (HMM)](https://github.com/gitkatrin/gesture_project/wiki/Tools#1-hidden-markov-model-hmm-iee-article)
     - [2. Condensation Algorithm](https://github.com/gitkatrin/gesture_project/wiki/Tools#2-condensation-algorithm-springerlink-article)
     - [3. Finite State Machines (FSMs)](https://github.com/gitkatrin/gesture_project/wiki/Tools#3-finite-state-machines-fsms-iee-article)
-    - [4. Connectionist Approach to Hand Gesture Recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools#4-connectionist-approach-to-hand-gesture-recognition)
-    - [5. Motion Trajectories](https://github.com/gitkatrin/gesture_project/wiki/Tools#5-motion-trajectories-springerlink-article)
+    - [4. Motion Trajectories](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition#4-motion-trajectories-springerlink-article)
 - ## [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
 
