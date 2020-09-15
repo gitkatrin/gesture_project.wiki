@@ -19,18 +19,19 @@
 
 **4. Hand recognition**
  1. Image classification: (2)
-    - Klassifikator verwenden: empfängt Input Bild, gibt Wahrscheinlichkeit zurück
-    - jeder klassifikator für neuronale Netzte der auf einen Datensatz trainiert wurde, welcher als Hände gekennzeichnete Bilder enthält
+    - using a classifier: receive as input an image, will return probability
+    - using a classifier for neuronal Networks, which was trained on an dataset containing images labeled as hands
  2. Hand detection: (1)
-    - Objekterkennungsaufgabe: verschied. Objekte auf dem Bild und Positionen werden ausgegeben
-    - Erkennungsnetzwerk verwenden: R-CNN, Fast R-CNN, Faster R-CNN, YOLO and SSD
-    - Erkennungsnetzwerk mit Basisnetzwerk verwenden (Vorraussetzung: vorgefertigtes Model und Hand-Datensatz (1000 Bilder, Beschriftung der Grundwahrheit))
-    - letzte Ebene des Models neu trainieren mit eigenen Daten
+    - Object detection: different objects and their locations as output
+    - using detection network (R-CNN, Fast R-CNN, Faster R-CNN, YOLO or SSD)
+    - using detection network with same base network (Fast R-CNN + ResNet, SSD + MobileNet, SSD + ResNet, etc.)
+    - requirement: pre-trained model and hands dataset (1000 Images, ground truth labels)
+    - last layer of the model are re-trained with custom data
  3. Gesture detection
-    - End-to-end-training in neuronal network with dataset of hand gestures
+    - End-to-end-training on neuronal network with dataset of hand gestures
  4. Keypoint detection
-    - Posedetector (OpenPose [attention: using this for hands ....)
-    - Openpose: 125 Keypoints between body, face, feets and hands (hand: 21 Keypoints; 4 each finger, 1 HANDGELENK)
-    - Victor Dibia-Handdetector with OpenPose keypoint detection
- 5. 3D keypoint detection
+    - Posedetector (OpenPose [attention: using this with hand detector turned on, the more people on the scene the slower it will run])
+    - Openpose: 125 keypoints between bodies, faces, foot and hands (hand: 21 Keypoints; 4 each finger, 1 wrist)
+    - Victor Dibia hand detector, then run OpenPose keypoint detection
+ 5. 3D keypoint detection ([Article](https://sites.google.com/site/geliuhaontu/home/cvpr2019))
    - trained neuronal network to lern the relationship between 3d-pose and 2d-pose
