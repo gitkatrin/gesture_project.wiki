@@ -35,3 +35,5 @@
     - Victor Dibia hand detector, then run OpenPose keypoint detection
  5. 3D keypoint detection ([Article](https://sites.google.com/site/geliuhaontu/home/cvpr2019))
    - trained neuronal network to lern the relationship between 3d-pose and 2d-pose
+
+![](https://15e1d750-a-62cb3a1a-s-sites.googlegroups.com/site/geliuhaontu/home/cvpr2019/cvpr2019_teaser.png?attachauth=ANoY7coK-4xk9JFm4yg_XOgV7mvXc2vEuBda0xougG0sBu9V6QWWg4SwVh0qyMC9PP0dbJV-dKkAuhF3bcCC6q76hH2b6DbOfniEatDoM5L4JO5BPeqjnNMISc524moeeGLGSN0087pAtZltWQmJtDWk6mxZIDf7bNFXdyLQTOfVmu-R3HOmoodDsMUtL2tcTMUAPVGVI-MNFsS0iLGTSfEVos91demuwNyTgG3l1ymV-AJewhCeqNI%3D&attredirects=0)
