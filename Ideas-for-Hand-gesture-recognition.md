@@ -27,8 +27,8 @@
     - using detection network with same base network (Fast R-CNN + ResNet, SSD + MobileNet, SSD + ResNet, etc.)
     - requirement: pre-trained model and hands dataset (1000 Images, ground truth labels)
     - last layer of the model are re-trained with custom data
-![Hand recognition](https://miro.medium.com/max/600/1*UBGN-ZXvL6jGqL-LuhFYow.gif)
 
+![Hand recognition](https://github.com/victordibia/handtracking/blob/master/images/chess1.gif)
 
  3. Gesture detection
     - End-to-end-training on neuronal network with dataset of hand gestures
