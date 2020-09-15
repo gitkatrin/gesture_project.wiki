@@ -18,8 +18,17 @@
  - Histogram tends are more accurate and takes into account current light conditions
 
 **4. Hand recognition**
- 1. Image classification
- 2. Hand detection
+ 1. Image classification: (2)
+    - Klassifikator verwenden: empfängt Input Bild, gibt Wahrscheinlichkeit zurück
+    - jeder klassifikator für neuronale Netzte der auf einen Datensatz trainiert wurde, welcher als Hände gekennzeichnete Bilder enthält
+ 2. Hand detection: (1)
+    - Objekterkennungsaufgabe: verschied. Objekte auf dem Bild und Positionen werden ausgegeben
+    - Erkennungsnetzwerk verwenden: R-CNN, Fast R-CNN, Faster R-CNN, YOLO and SSD
+    - Erkennungsnetzwerk mit Basisnetzwerk verwenden (Vorraussetzung: vorgefertigtes Model und Hand-Datensatz (1000 Bilder, Beschriftung der Grundwahrheit))
+    - letzte Ebene des Models neu trainieren mit eigenen Daten
  3. Gesture detection
+    - End-to-end-training in neuronal network with dataset of hand gestures
  4. Keypoint detection
+    - Posedetector (OpenPose)
+    - Openpose: 125 Keypoints between body, face, feets and hands (hand: 21 Keypoints; 4 each finger, 1 HANDGELENK)
  5. 3D keypoint detection
