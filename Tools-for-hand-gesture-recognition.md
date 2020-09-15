@@ -74,7 +74,3 @@ _Pengyu Hong, M. Turk and T. S. Huang, "Gesture modeling and recognition using f
 - recognizing hand gestures
 
 _Yang MH., Ahuja N. (**2001**) Recognizing Hand Gestures Using Motion Trajectories. In: Face Detection and Gesture Recognition for Human-Computer Interaction. The International Series in Video Computing, vol 1. Springer, Boston, MA_
-
-# 5. Hand Keypoint Detection
-- [Article](https://www.learnopencv.com/hand-keypoint-detection-using-deep-learning-and-opencv/)
-- [GitHub](https://github.com/spmallick/learnopencv/tree/master/HandPose)
