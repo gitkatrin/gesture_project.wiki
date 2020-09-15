@@ -17,7 +17,7 @@
  - dont work with changing light conditions and skin colors
  - Histogram tends are more accurate and takes into account current light conditions
 
-**4. Hand recognition**
+**4. Hand recognition** ([Article](https://medium.com/@apofeniaco/into-the-problem-of-hand-recognition-da30797450fe))
  1. Image classification: (2)
     - using a classifier: receive as input an image, will return probability
     - using a classifier for neuronal Networks, which was trained on an dataset containing images labeled as hands
