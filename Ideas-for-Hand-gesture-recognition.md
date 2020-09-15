@@ -13,5 +13,6 @@
 
 **3. Object Tracking with Changing color-space (OpenCV)**
  - [Article](https://dev.to/amarlearning/finger-detection-and-tracking-using-opencv-and-python-586m)
+- [Article indluding fingers extraction](https://www.researchgate.net/profile/Yousra_Ben_Jemaa/publication/225149336_Hand_Localization_and_Fingers_Features_Extraction_Application_to_Digit_Recognition_in_Sign_Language/links/0c96053217fcab0242000000/Hand-Localization-and-Fingers-Features-Extraction-Application-to-Digit-Recognition-in-Sign-Language.pdf)
  - dont work with changing light conditions and skin colors
  - Histogram tends are more accurate and takes into account current light conditions
