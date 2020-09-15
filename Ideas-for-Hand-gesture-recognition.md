@@ -29,6 +29,8 @@
  3. Gesture detection
     - End-to-end-training in neuronal network with dataset of hand gestures
  4. Keypoint detection
-    - Posedetector (OpenPose)
+    - Posedetector (OpenPose [attention: using this for hands ....)
     - Openpose: 125 Keypoints between body, face, feets and hands (hand: 21 Keypoints; 4 each finger, 1 HANDGELENK)
+    - Victor Dibia-Handdetector with OpenPose keypoint detection
  5. 3D keypoint detection
+   - trained neuronal network to lern the relationship between 3d-pose and 2d-pose
