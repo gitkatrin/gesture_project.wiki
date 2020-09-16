@@ -48,4 +48,9 @@
         - jede Stufe verwendet als Eingang Bildmerkmale und von vorheriger Stufe erzeugte Glaubenskarte
     - Anzahl der Stufen ≠ Anzahl der Schlüsselpunkte
     - Anzahl der Stufe hat Auswirkungen auf Genauigkeit und Ausführungszeit
- - 
+ - VGG-19 Model:
+    1. Schritt:
+        - Merkmalsextraktion und 3 Faltungen, die 128-Kanal-Mermalskarte erzeugen
+        - 6 Stufen jeweils 7 Faltungsschichten
+    2. Schritt:
+        - 
