@@ -40,17 +40,17 @@
 ![](https://15e1d750-a-62cb3a1a-s-sites.googlegroups.com/site/geliuhaontu/home/cvpr2019/cvpr2019_teaser.png?attachauth=ANoY7coK-4xk9JFm4yg_XOgV7mvXc2vEuBda0xougG0sBu9V6QWWg4SwVh0qyMC9PP0dbJV-dKkAuhF3bcCC6q76hH2b6DbOfniEatDoM5L4JO5BPeqjnNMISc524moeeGLGSN0087pAtZltWQmJtDWk6mxZIDf7bNFXdyLQTOfVmu-R3HOmoodDsMUtL2tcTMUAPVGVI-MNFsS0iLGTSfEVos91demuwNyTgG3l1ymV-AJewhCeqNI%3D&attredirects=0)
 
 # 5. Hand detection example ([Article](https://medium.com/@apofeniaco/training-a-hand-detector-like-the-openpose-one-in-tensorflow-45c5177d6679))
- - 21 Karten, jeder Punkt der Karte ein Wert, der Wahrscheinlichkeit angibt, dass schlüsselpunkt da ist
- - Punkt mit höchstem Wert für jede Karte verbinden
+ - output: 21 maps, one for each keypoint; each point of the map giving the probability for that keypoint 
+ - joining the points with the highest value for each map
  - Neuronal network: CPM (Convolutional Pose Machines):
-    - Folge von Stufen: 
-        - jede Stufe erzeugt Glaubenskarte für die Position jedes Teils 
-        - jede Stufe verwendet als Eingang Bildmerkmale und von vorheriger Stufe erzeugte Glaubenskarte
-    - Anzahl der Stufen ≠ Anzahl der Schlüsselpunkte
-    - Anzahl der Stufe hat Auswirkungen auf Genauigkeit und Ausführungszeit
- - VGG-19 Model:
-    1. Schritt:
-        - Merkmalsextraktion und 3 Faltungen, die 128-Kanal-Mermalskarte erzeugen
-        - 6 Stufen jeweils 7 Faltungsschichten
-    2. Schritt:
-        - 
+    - Sequence of stages: 
+        - each stage produces a belief map for the position of each part
+        - each stage takes as input both the image features and the belief map produced by the previous stage
+    - number of stages ≠ number of keypoints
+    - Adding more or less stages affects the accuracy and the execution time
+ - VGG-19 Model
+ - Train network with hands dataset and label data (define loss function)
+ - disired belief maps: putting Gaussian peaks at ground truth locarions of each body part
+ - Train the network:
+    - dataset from CMU: Hands from Synthetic Data (containing different perspectives of a 3D hand model on a lot possible poses)
+    - 
