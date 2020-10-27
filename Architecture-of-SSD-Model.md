@@ -1,4 +1,4 @@
-# Mobile Net Architecture
+# 1. Mobile Net Architecture
 
 1) relationship inside one channel <math> D<sub>K</sub> * D<sub>K</sub>* M <math>
     - first filter on first channel, second filter on second channel, ...
@@ -12,7 +12,7 @@
 
       <img src="https://github.com/gitkatrin/gesture_project/blob/master/images/mobile_net.png" width="220">
 
-# SSD Architecture (Single Shot Detection; [SSD Paper Link](https://arxiv.org/pdf/1512.02325.pdf "SSD Paper"))
+# 2. SSD Architecture (Single Shot Detection; [SSD Paper Link](https://arxiv.org/pdf/1512.02325.pdf "SSD Paper"))
 
    <img src="https://github.com/gitkatrin/gesture_project/blob/master/images/SSD_Model.jpeg" width="800">
    
