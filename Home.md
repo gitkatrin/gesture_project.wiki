@@ -15,4 +15,6 @@ Welcome to the gesture_project wiki!
     - [3. Finite State Machines (FSMs)](https://github.com/gitkatrin/gesture_project/wiki/Tools#3-finite-state-machines-fsms-iee-article)
     - [4. Motion Trajectories](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition#4-motion-trajectories-springerlink-article)
 - ## [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
-
+- ## [Architecture of Mobilenet SSD Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-Mobilenet-SSD-Model)
+   - [1. Mobile Net Architecture](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Model#1-mobile-net-architecture)
+   - [2. SSD Architecture](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Model#2-ssd-architecture-single-shot-detection-ssd-paper-link)
