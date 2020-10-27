@@ -1,4 +1,4 @@
-# 1. Mobile Net Architecture
+# 1. MobileNet Architecture
 
 1) relationship inside one channel <math> D<sub>K</sub> * D<sub>K</sub>* M <math>
     - first filter on first channel, second filter on second channel, ...
