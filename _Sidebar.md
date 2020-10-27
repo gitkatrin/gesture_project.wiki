@@ -3,4 +3,5 @@
 3. [Tools for hand gesture recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition)
 4. [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
 5. [Neuronal Networks (general infos)](https://github.com/gitkatrin/gesture_project/wiki/Neuronal-Networks-(general-infos))
-6. [Architecture of SSD Mobilenet Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model)
+6. [Comparison Operators (general)](https://github.com/gitkatrin/gesture_project/wiki/Comparison-Operators-(general))
+7. [Architecture of SSD Mobilenet Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model)
