@@ -2,3 +2,4 @@
 - ## [Related Works](https://github.com/gitkatrin/gesture_project/wiki/Related-Works)
 - ## [Tools for hand gesture recognition](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition)
 - ## [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
+- ## [Architecture of Mobilenet SSD Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-Mobilenet-SSD-Model)
