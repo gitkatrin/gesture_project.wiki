@@ -1,6 +1,9 @@
 https://github.com/gitkatrin/gesture_project/blob/master/test_outputs/Bildschirmvideo%20von%2029.10.2020%2010_21_56.webm
 
 
+![](https://github.com/gitkatrin/gesture_project/blob/master/test_outputs/Bildschirmvideo%20von%2029.10.2020%2010_21_56.webm
+){type=video/webm}
+
 <video src="https://github.com/gitkatrin/gesture_project/blob/master/test_outputs/Bildschirmvideo%20von%2029.10.2020%2010_21_56.webm">
 
 
