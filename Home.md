@@ -17,7 +17,7 @@ Welcome to the gesture_project wiki!
     - [3. Finite State Machines (FSMs)](https://github.com/gitkatrin/gesture_project/wiki/Tools#3-finite-state-machines-fsms-iee-article)
     - [4. Motion Trajectories](https://github.com/gitkatrin/gesture_project/wiki/Tools-for-hand-gesture-recognition#4-motion-trajectories-springerlink-article)
 - [Comparison of the tools](https://github.com/gitkatrin/gesture_project/wiki/Comparison-of-the-tools)
-- [Neuronal Networks (general infos)](https://github.com/gitkatrin/gesture_project/wiki/Neuronal-Networks-(general-infos))
+- [Neural Networks (general infos)](https://github.com/gitkatrin/gesture_project/wiki/Neural-Networks-(general-infos))
 - [Comparison Operators (general)](https://github.com/gitkatrin/gesture_project/wiki/Comparison-Operators-(general))
 - [Architecture of SSD Mobilenet Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model)
     - [1. Mobile Net Architecture](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model#1-mobilenet-architecture)
