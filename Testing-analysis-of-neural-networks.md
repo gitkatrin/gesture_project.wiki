@@ -1,4 +1,5 @@
 References: https://www.neuraldesigner.com/learning/tutorials/testing-analysis
+Tensorflow classes and modules: https://www.tensorflow.org/api_docs/python/tf/keras/metrics
 ---
 
 # 1. Approximation testing methods
