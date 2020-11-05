@@ -22,3 +22,4 @@ Welcome to the gesture_project wiki!
 - [Architecture of SSD Mobilenet Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model)
     - [1. Mobile Net Architecture](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model#1-mobilenet-architecture)
     - [2. SSD Architecture](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model#2-ssd-architecture-single-shot-detection-ssd-paper-link)
+- [Testing analysis of neural networks](https://github.com/gitkatrin/gesture_project/wiki/Testing-analysis-of-neural-networks)
