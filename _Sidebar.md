@@ -5,3 +5,4 @@
 5. [Neural Networks (general infos)](https://github.com/gitkatrin/gesture_project/wiki/Neural-Networks-(general-infos))
 6. [Comparison Operators (general)](https://github.com/gitkatrin/gesture_project/wiki/Comparison-Operators-(general))
 7. [Architecture of SSD Mobilenet Model](https://github.com/gitkatrin/gesture_project/wiki/Architecture-of-SSD-Mobilenet-Model)
+8. [Testing analysis of neural networks](https://github.com/gitkatrin/gesture_project/wiki/Testing-analysis-of-neural-networks)
