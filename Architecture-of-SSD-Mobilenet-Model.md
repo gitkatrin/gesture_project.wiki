@@ -18,7 +18,7 @@
    
 - 7 Layer, each layer has a different size of feature map (e.g. Layer one has a feature map size of 38x38)
 - Boxes:
-> - Anchor Boxes: pre-computed, fixed size bounding boxes that closely match the distribution of the original ground truth boxes
+> - Default/Anchor Boxes: pre-computed, fixed size bounding boxes that closely match the distribution of the original ground truth boxes
 
 1) Detection of 4 or 6 default boxes for each cell in every feature map -> summarized: 8732 Detections per Class
 
